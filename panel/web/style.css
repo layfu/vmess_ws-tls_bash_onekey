@@ -56,7 +56,7 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 /* 环境光晕：极淡的顶部氛围光，营造呼吸感 */
